@@ -37,7 +37,7 @@ class LLMResponse:
 DEFAULT_MODELS = {
     LLMProvider.OPENAI: "gpt-4o",
     LLMProvider.ANTHROPIC: "claude-sonnet-4-20250514",
-    LLMProvider.GOOGLE: "gemini-2.0-flash",
+    LLMProvider.GOOGLE: "gemini-2.5-flash",
 }
 
 
